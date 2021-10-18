@@ -88,8 +88,9 @@ local_settings.py
 migrations/
 
 ### Enviromnental variable
-.env
 
 ### database
 db.sqlite3
 
+config.bat
+node_modules
